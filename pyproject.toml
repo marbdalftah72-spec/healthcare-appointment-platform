@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "healthcare-appointment-platform"
+version = "1.0.0"
+description = "Dependency-free healthcare appointment system: scheduling, waitlists, billing, insurance, intake, reporting, CLI and API-like dispatcher."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["healthcare", "appointments", "scheduling", "clinic", "billing"]
+dependencies = []
+
+[project.scripts]
+healthcare-platform = "healthcare_platform.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
