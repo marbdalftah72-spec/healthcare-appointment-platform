@@ -185,3 +185,14 @@ Ammar Abdel Fattah (عمار عبد الفتاح) — AI Engineer
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Healthcare Appointment Platform cover](https://capsule-render.vercel.app/api?type=waving&color=0:11998e,100:38ef7d&height=160&section=header&text=Healthcare%20Appointment%20Platform&fontSize=36&fontColor=ffffff&animation=fadeIn)
+
+![Healthcare Appointment Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=healthcare-appointment-platform&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
